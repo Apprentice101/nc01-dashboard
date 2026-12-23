@@ -1,8 +1,8 @@
 {
   "version": "1",
-  "dataAsOf": "2026-12-16",
-  "updatedAt": "2026-12-16T15:00:44.925Z",
-  "exportedAt": "2026-12-16T15:05:46.103Z",
+  "dataAsOf": "2026-12-23",
+  "updatedAt": "2026-12-23T11:06:09.562Z",
+  "exportedAt": "2026-12-23T11:11:42.119Z",
   "districtCode": "NC-01",
   "data": {
     "DISTRICT": {
@@ -250,7 +250,7 @@
         "sourceType": "civic-nonprofit",
         "hierarchyLevel": 5,
         "dateAccessed": "2026-07-09",
-        "lastVerified": "2026-12-16",
+        "lastVerified": "2026-12-23",
         "confidence": "unconfirmed"
       },
       "src-multistate-redistricting-litigation": {
@@ -1814,17 +1814,17 @@
       }
     ],
     "LAST_REFRESH": {
-      "id": "run-2026-12-16-nc01-auto",
-      "startedAt": "2026-12-16T15:00:40.873Z",
-      "completedAt": "2026-12-16T15:00:44.925Z",
+      "id": "run-2026-12-23-nc01-auto",
+      "startedAt": "2026-12-23T11:06:04.679Z",
+      "completedAt": "2026-12-23T11:06:09.562Z",
       "triggerType": "scheduled",
       "sourcesChecked": 12,
       "updatesCreated": 0,
       "conflictsCreated": 0,
       "errors": [],
-      "summary": "Automated refresh completed 2026-12-16 for NC-01. Sources checked: 12. LLM verifications: 13. 1 lastVerified bump on unchanged sources."
+      "summary": "Automated refresh completed 2026-12-23 for NC-01. Sources checked: 12. LLM verifications: 13. 1 lastVerified bump on unchanged sources."
     },
-    "NEXT_REFRESH_AT": "2026-12-23T15:00:44.925Z",
+    "NEXT_REFRESH_AT": "2026-12-30T11:06:09.562Z",
     "WEEKLY_REPORT": {
       "id": "wr-nc01-2026-w28",
       "periodStart": "2026-07-09",
